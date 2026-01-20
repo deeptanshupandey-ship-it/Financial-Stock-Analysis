@@ -1,0 +1,7 @@
+Symbol,Company,Start_Price,End_Price,Avg_Price,Min_Price,Max_Price,Avg_Daily_Return,Volatility,Min_Daily_Return,Max_Daily_Return,Avg_Volume,Total_Return,Sharpe_Ratio
+AXP,American Express,119.95,364.79,204.75,107.39,384.04,0.11,1.85,-9.97,13.38,3161730.46,204.12,0.055
+COF,Capital One Financial,99.22,239.14,140.38,81.7,257.94,0.09,2.2,-9.96,15.01,3096195.53,141.02,0.037
+GS,Goldman Sachs,256.96,962.0,422.55,240.8,975.86,0.12,1.72,-9.21,13.1,2429226.0,274.38,0.065
+JPM,JP Morgan Chase,118.73,312.47,174.94,94.27,334.61,0.09,1.53,-7.48,11.54,11089488.12,163.17,0.054
+MA,Mastercard Inc.,325.03,539.49,419.44,278.02,597.27,0.05,1.52,-7.69,9.12,3060649.92,65.98,0.028
+V,Visa Inc.,197.83,328.3,254.51,173.29,371.92,0.05,1.43,-7.74,10.6,7102066.11,65.95,0.029
