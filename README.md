@@ -114,12 +114,6 @@ After running `python stock_analysis.py`, check the `reports/` folder for detail
 
 ---
 
-## 📈 Power BI Dashboard
-
-See `powerbi/README.md` for instructions on building the interactive dashboard.
-
----
-
 ## 🔧 SQL Queries
 
 The project includes SQL queries for analysis. Data is stored in SQLite database at `data/stocks.db`.
@@ -147,7 +141,7 @@ Example queries in `sql/queries.sql`:
 
 ## 👤 Author
 
-*Your Name*
+*Deeptanshu Pandey*
 
 ---
 
